@@ -1,0 +1,31 @@
+name: tinta
+description: "Tinta - app escolar de notas local (Web/Android). Fase 3 (MVP final)."
+publish_to: 'none'
+version: 0.3.0+3
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  # Editor rich text (Quill Delta). API v11: QuillController + QuillSimpleToolbar
+  # + QuillEditor.basic con QuillSimpleToolbarConfig / QuillEditorConfig.
+  flutter_quill: ^11.0.0
+  # Persistencia local mediante Map JSON por nota (sin adapters ni build_runner).
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  # Syntax highlighting de los bloques de código (HighlightView + temas).
+  # Elegido por simplicidad: widget directo `language:` + theme claro/oscuro.
+  flutter_highlight: ^0.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
